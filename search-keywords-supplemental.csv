@@ -1,0 +1,20 @@
+sku,search_keywords
+VNSPD-052,differential skid plate|diff guard|underbody armor|engine guard|bash plate
+VNSPD-052B,differential skid plate|diff guard|underbody armor|engine guard|bash plate
+VNSPD-062,ski|skis|ski rack|snowboard|snowboard rack|snow gear|cargo basket|surfboard
+VNSPD-062B,ski|skis|ski rack|snowboard|snowboard rack|snow gear|cargo basket|surfboard
+VNSPD-031B + VNSPD-033B + VNSPD-036  + VNSPD-062B,ski|skis|ski rack|snowboard|snowboard rack|snow gear|cargo basket|surfboard
+VNSPD-031B + VNSPD-033B + VNSPD-036  + VNSPD-062B + VNSPD-043,ski|skis|ski rack|snowboard|snowboard rack|snow gear|cargo basket|surfboard
+TVM-SKIDPLT-RAW-2WD,differential skid plate|diff guard|underbody armor|engine guard|bash plate
+TVM-SKIDPLT-RAW-AWD,differential skid plate|diff guard|underbody armor|engine guard|bash plate
+TVM-SKIDPLT-TPC-2WD,differential skid plate|diff guard|underbody armor|engine guard|bash plate
+TVM-SKIDPLT-TPC-AWD,differential skid plate|diff guard|underbody armor|engine guard|bash plate
+TWS-34,sliding door grab handle|grab bar|assist handle|entry handle
+TWS-24,sliding door grab handle|grab bar|assist handle|entry handle
+32723-OOS,ski|snowboard|backcountry|avalanche shovel|snow gear
+32724,ski|snowboard|backcountry|avalanche shovel|snow gear
+32722-OOS,ski|snowboard|backcountry|avalanche shovel|snow gear
+32725-OOS,ski|snowboard|backcountry|avalanche shovel|snow gear
+32976,ski|snowboard|backcountry|avalanche shovel|snow gear
+HEATER-D,webasto|airtop|espar|parking heater|air heater|van heater
+HEATER-G,webasto|airtop|espar|parking heater|air heater|van heater|gas heater
